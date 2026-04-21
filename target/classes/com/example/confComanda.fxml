@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ContrladorComanda">
+   <children>
+      <CheckBox fx:id="descuentoCheckBox" layoutX="418.0" layoutY="232.0" mnemonicParsing="false" text="Descuento" />
+      <CheckBox fx:id="pagaConTarjetaCheckBox" layoutX="419.0" layoutY="263.0" mnemonicParsing="false" text="Paga con Tarjeta" />
+      <RadioButton fx:id="pizzaRadioButton" layoutX="86.0" layoutY="65.0" mnemonicParsing="false" selected="true" text="Pizza">
+         <toggleGroup>
+            <ToggleGroup fx:id="Comida" />
+         </toggleGroup></RadioButton>
+      <RadioButton fx:id="hamburguesaRadioButton" layoutX="87.0" layoutY="104.0" mnemonicParsing="false" selected="true" text="Hamburguesa" toggleGroup="$Comida" />
+      <RadioButton fx:id="platoCombinadoRadioButton" layoutX="88.0" layoutY="144.0" mnemonicParsing="false" selected="true" text="Plato combinado" toggleGroup="$Comida" />
+      <RadioButton fx:id="refrescoRadioButton" layoutX="257.0" layoutY="65.0" mnemonicParsing="false" selected="true" text="Refrresco">
+         <toggleGroup>
+            <ToggleGroup fx:id="Bebida" />
+         </toggleGroup></RadioButton>
+      <RadioButton fx:id="cervezaRadioButton" layoutX="258.0" layoutY="104.0" mnemonicParsing="false" selected="true" text="Cerveza" toggleGroup="$Bebida" />
+      <RadioButton fx:id="aguaRadioButton" layoutX="259.0" layoutY="144.0" mnemonicParsing="false" text="Agua" toggleGroup="$Bebida" />
+      <Button fx:id="btnSiguiente" layoutX="494.0" layoutY="336.0" mnemonicParsing="false" onAction="#siguiente" text="Siguiente" />
+      <Label layoutX="86.0" layoutY="180.0" text="Comentarios:">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="comentariosTextArea" layoutX="81.0" layoutY="204.0" prefHeight="95.0" prefWidth="263.0" />
+      <Label fx:id="labelMesa" layoutX="61.0" layoutY="336.0" prefHeight="20.0" prefWidth="121.0">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="labelComensal" layoutX="196.0" layoutY="336.0" prefHeight="20.0" prefWidth="88.0">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnCancelar" layoutX="494.0" layoutY="61.0" mnemonicParsing="false" onAction="#cancelar" text="Cancelar" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ControladorMesa">
+   <children>
+      <Button fx:id="sigui" contentDisplay="CENTER" layoutX="538.0" layoutY="347.0" mnemonicParsing="false" text="-&gt;" />
+      <Label layoutX="172.0" layoutY="60.0" text="Sala">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <GridPane layoutX="30.0" layoutY="101.0" prefHeight="170.0" prefWidth="320.0">
+        <columnConstraints>
+          <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button fx:id="mesa1" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa2" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 2" GridPane.columnIndex="1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa3" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 3" GridPane.columnIndex="2">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa4" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 4" GridPane.columnIndex="3">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa5" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 5" GridPane.rowIndex="1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa6" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 6" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa7" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 7" GridPane.columnIndex="2" GridPane.rowIndex="1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa8" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 8" GridPane.columnIndex="3" GridPane.rowIndex="1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa9" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 9" GridPane.rowIndex="2">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa10" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 10" GridPane.columnIndex="1" GridPane.rowIndex="2">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa11" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 11" GridPane.columnIndex="2" GridPane.rowIndex="2">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesa12" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 12" GridPane.columnIndex="3" GridPane.rowIndex="2">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+         </children>
+      </GridPane>
+      <GridPane layoutX="388.0" layoutY="101.0" prefHeight="170.0" prefWidth="160.0">
+        <columnConstraints>
+          <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button fx:id="mesaT1" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesaT2" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 2" GridPane.columnIndex="1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesaT3" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 3" GridPane.rowIndex="1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesaT4" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 4" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesaT5" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 5" GridPane.rowIndex="2">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+            <Button fx:id="mesaT6" mnemonicParsing="false" prefHeight="40.0" prefWidth="59.0" text="MESA 6" GridPane.columnIndex="1" GridPane.rowIndex="2">
+               <font>
+                  <Font size="10.0" />
+               </font>
+            </Button>
+         </children>
+      </GridPane>
+      <Label layoutX="436.0" layoutY="60.0" text="Terraza">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="txtCamarero" layoutX="42.0" layoutY="302.0" prefHeight="27.0" prefWidth="128.0">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
